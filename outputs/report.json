@@ -1,0 +1,161 @@
+{
+  "source": {
+    "url": "https://github.com/maks-sh/scikit-uplift-data/releases/download/hillstrom-v1/hillstorm_no_indices.csv.gz",
+    "sha256": "bab6578f60db5d792f1c2372c502f029152a5249cf5ea84390f3b7f885d7234f",
+    "bytes": 443070,
+    "publisher": "https://blog.minethatdata.com/2008/03/minethatdata-e-mail-analytics-and-data.html",
+    "source_records": 64000
+  },
+  "arms": [
+    "Mens E-Mail",
+    "No E-Mail"
+  ],
+  "outcome": "two-week site visit",
+  "looks": [
+    {
+      "n": 10653,
+      "n_treat": 5323,
+      "n_control": 5330,
+      "srm_p": 0.9459283892838043,
+      "absolute_lift": 0.08054493949757487,
+      "p_value": 5.598101300038966e-32,
+      "adjusted_interval": [
+        0.06356089006022225,
+        0.09752898893492748
+      ],
+      "crosses_boundary": true
+    },
+    {
+      "n": 21306,
+      "n_treat": 10660,
+      "n_control": 10646,
+      "srm_p": 0.9235897399915717,
+      "absolute_lift": 0.07087126593891989,
+      "p_value": 2.8763781922678382e-49,
+      "adjusted_interval": [
+        0.05893698502128164,
+        0.08280554685655814
+      ],
+      "crosses_boundary": true
+    },
+    {
+      "n": 31960,
+      "n_treat": 15938,
+      "n_control": 16022,
+      "srm_p": 0.6384493032367172,
+      "absolute_lift": 0.07491048001995124,
+      "p_value": 2.7850936987007616e-81,
+      "adjusted_interval": [
+        0.06516224814312066,
+        0.08465871189678181
+      ],
+      "crosses_boundary": true
+    },
+    {
+      "n": 42613,
+      "n_treat": 21307,
+      "n_control": 21306,
+      "srm_p": 0.9961348415003554,
+      "absolute_lift": 0.07658956365153125,
+      "p_value": 5.685165482802317e-112,
+      "adjusted_interval": [
+        0.06813281158912422,
+        0.08504631571393827
+      ],
+      "crosses_boundary": true
+    }
+  ],
+  "first_crossing": 1,
+  "fixed_final_analysis": {
+    "n": 42613,
+    "n_treat": 21307,
+    "n_control": 21306,
+    "srm_p": 0.9961348415003554,
+    "absolute_lift": 0.07658956365153125,
+    "p_value": 5.685165482802317e-112,
+    "adjusted_interval": [
+      0.06995350121810838,
+      0.08322562608495411
+    ],
+    "crosses_boundary": true
+  },
+  "example_plans": [
+    {
+      "baseline": 0.05,
+      "minimum_absolute_lift": 0.01,
+      "fixed_n_per_arm": 8158,
+      "four_look_n_per_arm": 11591
+    },
+    {
+      "baseline": 0.05,
+      "minimum_absolute_lift": 0.02,
+      "fixed_n_per_arm": 2213,
+      "four_look_n_per_arm": 3144
+    },
+    {
+      "baseline": 0.05,
+      "minimum_absolute_lift": 0.03,
+      "fixed_n_per_arm": 1059,
+      "four_look_n_per_arm": 1505
+    },
+    {
+      "baseline": 0.1,
+      "minimum_absolute_lift": 0.01,
+      "fixed_n_per_arm": 14751,
+      "four_look_n_per_arm": 20958
+    },
+    {
+      "baseline": 0.1,
+      "minimum_absolute_lift": 0.02,
+      "fixed_n_per_arm": 3841,
+      "four_look_n_per_arm": 5458
+    },
+    {
+      "baseline": 0.1,
+      "minimum_absolute_lift": 0.03,
+      "fixed_n_per_arm": 1774,
+      "four_look_n_per_arm": 2521
+    },
+    {
+      "baseline": 0.15,
+      "minimum_absolute_lift": 0.01,
+      "fixed_n_per_arm": 20559,
+      "four_look_n_per_arm": 29209
+    },
+    {
+      "baseline": 0.15,
+      "minimum_absolute_lift": 0.02,
+      "fixed_n_per_arm": 5274,
+      "four_look_n_per_arm": 7493
+    },
+    {
+      "baseline": 0.15,
+      "minimum_absolute_lift": 0.03,
+      "fixed_n_per_arm": 2402,
+      "four_look_n_per_arm": 3413
+    },
+    {
+      "baseline": 0.2,
+      "minimum_absolute_lift": 0.01,
+      "fixed_n_per_arm": 25583,
+      "four_look_n_per_arm": 36346
+    },
+    {
+      "baseline": 0.2,
+      "minimum_absolute_lift": 0.02,
+      "fixed_n_per_arm": 6510,
+      "four_look_n_per_arm": 9249
+    },
+    {
+      "baseline": 0.2,
+      "minimum_absolute_lift": 0.03,
+      "fixed_n_per_arm": 2943,
+      "four_look_n_per_arm": 4181
+    }
+  ],
+  "monitoring": [
+    "sample-ratio-mismatch and assignment deduplication before reading outcomes",
+    "all exposures must mature through the full two-week window",
+    "prespecify windows, metric and stopping rules before launch"
+  ]
+}
